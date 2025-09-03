@@ -289,7 +289,6 @@
     (ok true)
   )
 )
-
 ;; Transfer IP ownership
 (define-public (transfer-ip-ownership (ip-id uint) (new-owner principal))
   (let ((ip (unwrap! (map-get? intellectual-properties { ip-id: ip-id }) ERR_IP_NOT_FOUND)))
