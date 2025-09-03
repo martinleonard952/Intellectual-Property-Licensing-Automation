@@ -225,7 +225,6 @@
     (ok { usage-sequence: current-sequence, royalty-due: royalty-due })
   )
 )
-
 ;; Pay royalties for logged usage
 (define-public (pay-royalty
   (ip-id uint)
