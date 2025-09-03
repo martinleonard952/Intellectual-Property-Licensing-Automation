@@ -264,7 +264,6 @@
     (ok true)
   )
 )
-
 ;; Renew license (manual or auto-renewal)
 (define-public (renew-license (license-id uint) (additional-duration uint))
   (let ((license (unwrap! (map-get? licenses { license-id: license-id }) ERR_LICENSE_NOT_FOUND))
