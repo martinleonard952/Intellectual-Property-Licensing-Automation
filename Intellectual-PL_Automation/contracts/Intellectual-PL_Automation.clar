@@ -303,7 +303,6 @@
     (ok true)
   )
 )
-
 ;; Revoke license (IP owner only)
 (define-public (revoke-license (license-id uint))
   (let ((license (unwrap! (map-get? licenses { license-id: license-id }) ERR_LICENSE_NOT_FOUND))
