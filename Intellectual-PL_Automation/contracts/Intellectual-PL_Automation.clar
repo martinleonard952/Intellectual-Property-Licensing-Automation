@@ -183,7 +183,6 @@
     (ok license-id)
   )
 )
-
 ;; Log IP usage and calculate royalties
 (define-public (log-usage
   (ip-id uint)
