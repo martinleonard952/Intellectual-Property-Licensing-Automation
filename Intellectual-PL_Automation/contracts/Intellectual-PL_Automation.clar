@@ -318,7 +318,6 @@
     (ok true)
   )
 )
-
 ;; Update IP details (owner only)
 (define-public (update-ip-details 
   (ip-id uint)
